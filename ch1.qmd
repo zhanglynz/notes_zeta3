@@ -1,0 +1,28 @@
+# Euler's Problem
+
+**page 5-6**
+
+A really hard problem in 1730s,
+$$
+\sum_{k=1}^{\infty} \frac{1}{k^2}=?
+$$
+
+"They [mathematicians] wanted an exact symbolic expression involving integers (and roots of integers), simple functions (like the exponential, logarithmic, factorial, and trigonometric),
+and known constants like $\pi$ and $e$. The simpler that expression, the better, and in fact, Euler found such an expression in 1734."
+
+**page 7**
+
+Nicole Oresme's proof:
+
+$$
+\begin{array}{rl}
+\sum_{k=1}^{\infty} \frac{1}{k} & > 1 + \frac{1}{2} + \frac{2}{4} + \frac{4}{8} + \cdots\\
+&= 1 + \frac{1}{2} + \frac{1}{2} + \frac{1}{2} + \cdots\\
+& > N,
+\end{array}
+$$
+where $N$ is any a positive number.
+That is,
+$$
+\lim_{q\rightarrow \infty} h(q) = \infty.
+$$

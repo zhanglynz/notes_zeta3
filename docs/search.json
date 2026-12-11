@@ -1,0 +1,32 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Notes on ‘In Pursuit of Zeta-3’",
+    "section": "",
+    "text": "Preface\nNotes on In Pursuit of Zeta-3 by Paul J. Nahin.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "book_preface.html",
+    "href": "book_preface.html",
+    "title": "1  Book’s Preface",
+    "section": "",
+    "text": "page xi (11)\nThis book is “an historical introduction to the nature of zeta-3 and related topics.”\npage xviii (18)\nInteresting integral: \\[\n\\int_0^1 x^{2q-1}\\ln(1+x) = \\frac{h(2q)-h(q)}{2q},\\ \\hbox{for integer}\\ q\\ge 1,\n\\] where \\[\nh(q) = \\sum_{k=1}^q \\frac{1}{k}.\n\\]\npage xviiii (19)\nBotez-Catalan identify: \\[\n\\sum_{k=1}^{2q} (-1)^{k+1}\\frac{1}{k}=h(2q) - h(q).\n\\]\npage xx (20)\nAn upper bound of Fibonacci sequence \\(x_n=1, 1, 2, 3, 5, \\ldots\\) \\[\nx_n &lt; 2^n.\n\\] \\[x_{50}=12,586,269,025\\approx 1.25\\times 10^{10},\\]\n\\[ 2^{50}\\approx 1.12\\times 10^{15},\\] so our bound is pretty loose!\nInteresting integrals:\n\\[\n\\int_0^1 \\frac{1}{\\sqrt{x-x^2}}dx=\\pi,\n\\] and \\[\n\\int_a^b \\frac{1}{\\sqrt{(x-a)(b-x)}}dx=\\pi\\ \\hbox{for}\\ 0&lt;a&lt;b.\n\\] The key: \\[\n\\int \\frac{1}{\\sqrt{a^2-x^2}}dx= \\arcsin(x/a) + C.\n\\]",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Book's Preface</span>"
+    ]
+  },
+  {
+    "objectID": "ch1.html",
+    "href": "ch1.html",
+    "title": "2  Euler’s Problem",
+    "section": "",
+    "text": "page 5-6\nA really hard problem in 1730s, \\[\n\\sum_{k=1}^{\\infty} \\frac{1}{k^2}=?\n\\]\n“They [mathematicians] wanted an exact symbolic expression involving integers (and roots of integers), simple functions (like the exponential, logarithmic, factorial, and trigonometric), and known constants like \\(\\pi\\) and \\(e\\). The simpler that expression, the better, and in fact, Euler found such an expression in 1734.”\npage 7\nNicole Oresme’s proof:\n\\[\n\\begin{array}{rl}\n\\sum_{k=1}^{\\infty} \\frac{1}{k} & &gt; 1 + \\frac{1}{2} + \\frac{2}{4} + \\frac{4}{8} + \\cdots\\\\\n&= 1 + \\frac{1}{2} + \\frac{1}{2} + \\frac{1}{2} + \\cdots\\\\\n& &gt; N,\n\\end{array}\n\\] where \\(N\\) is any a positive number. That is, \\[\n\\lim_{q\\rightarrow \\infty} h(q) = \\infty.\n\\]",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Euler's Problem</span>"
+    ]
+  }
+]

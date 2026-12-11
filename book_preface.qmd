@@ -1,0 +1,48 @@
+# Book's Preface
+
+**page xi (11)**
+
+This book is "an historical introduction to the nature of zeta-3 and related topics."
+
+**page xviii (18)**
+
+Interesting integral:
+$$
+\int_0^1 x^{2q-1}\ln(1+x) = \frac{h(2q)-h(q)}{2q},\ \hbox{for integer}\ q\ge 1,
+$$
+where 
+$$
+h(q) = \sum_{k=1}^q \frac{1}{k}.
+$$
+
+**page xviiii (19)**
+
+*Botez-Catalan identify:*
+$$
+\sum_{k=1}^{2q} (-1)^{k+1}\frac{1}{k}=h(2q) - h(q).
+$$
+
+**page xx (20)**
+
+An upper bound of Fibonacci sequence $x_n=1, 1, 2, 3, 5, \ldots$
+$$
+x_n < 2^n.
+$$
+$$x_{50}=12,586,269,025\approx 1.25\times 10^{10},$$
+
+$$ 2^{50}\approx 1.12\times 10^{15},$$
+so our bound is pretty loose!
+
+Interesting integrals:
+
+$$
+\int_0^1 \frac{1}{\sqrt{x-x^2}}dx=\pi,
+$$
+and
+$$
+\int_a^b \frac{1}{\sqrt{(x-a)(b-x)}}dx=\pi\ \hbox{for}\ 0<a<b.
+$$
+The key:
+$$
+\int \frac{1}{\sqrt{a^2-x^2}}dx= \arcsin(x/a) + C.
+$$
