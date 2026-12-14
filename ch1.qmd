@@ -43,7 +43,7 @@ expression is, today, an ongoing efforts involving many of the best mathematicia
 
 **page 11**
 
-"In 1859 the German mathematician Berhard Riemann extended Euler's $\zeta(s)$ to complex values (which, of course, includes the integers as special cases). Today, $\zeta(s)$ is called the Riemann zeta function, although its origin is with Euler."
+"In 1859 the German mathematician Bernhard Riemann extended Euler's $\zeta(s)$ to complex values (which, of course, includes the integers as special cases). Today, $\zeta(s)$ is called the Riemann zeta function, although its origin is with Euler."
 
 Euler's definition:
 $$
@@ -121,3 +121,114 @@ $$
 B = -\sum_{k=1}^{\infty} \frac{1}{2k}.
 $$
 "Just Riemann's observation that there is always some rearrangement of terms in $A$ and $B$ that will result in the convergence of $A+B$ to any value, negative or positive, that you wish."
+
+**page 25**
+
+Definition of Gamma function:
+$$
+\Gamma(t) = \int_{0}^{\infty} x^{t-1} e^{-x}dx,\ t>0.
+$$
+
+Recurrence relation:
+$$
+\Gamma(t+1) = t\Gamma(t).
+$$
+For positive integer $n$,
+$$
+\Gamma(n) = (n-1)!.
+$$
+
+Rewriting the recurrence relation as
+$$
+\Gamma(t) = \frac{\Gamma(t+1)}{t},
+$$
+we can extend $\Gamma(t)$ for $t\in (-1, 0)\cup (-2, -1)\cup (-3, -2)\cup \cdots.$
+
+**page 27**
+
+Define 
+$$
+t! = \Gamma(t+1),
+$$
+for $t>-1$ or $t<-1$ but not a negative integer.
+
+Special cases:
+$$
+(-\frac{1}{2})!=\Gamma(-\frac{1}{2}+1)=\Gamma(\frac{1}{2})=\sqrt{\pi},
+$$
+and 
+$$
+(\frac{1}{2})! = \Gamma(\frac{1}{2}+1)=\frac{1}{2}\Gamma(\frac{1}{2})=\frac{\sqrt{\pi}}{2}.
+$$
+Interesting fact:
+$$
+(-\frac{1}{2})! (\frac{1}{2})! = \frac{\pi}{2}.
+$$
+
+**page 33**
+
+$$
+(n!)(-n)! = \frac{n\pi}{\sin(n\pi)}.
+$$
+
+**page 35**
+
+$$
+n\Gamma(n)\Gamma(1-n) = \frac{n\pi}{\sin(n\pi)},
+$$
+or equivalently
+$$
+n!(-n)! = \frac{n\pi}{\sin(n\pi)},
+$$
+which implies
+$$
+(-n)!=\frac{n\pi}{n!\sin(n\pi)}.
+$$
+
+**sidebar**
+
+Let $\epsilon$ be a tiny positive number (i.e. it can be as close to 0 from the right as possible).
+$$
+\Gamma(-\epsilon) = \frac{\Gamma(-\epsilon + 1)}{-\epsilon}\rightarrow -\infty,\ \hbox{as}\ \epsilon\rightarrow 0.
+$$
+
+$$
+\Gamma(-1+\epsilon) = \frac{\Gamma(-1+\epsilon + 1)}{-1+\epsilon}\rightarrow -\infty,\ \hbox{as}\ \epsilon\rightarrow 0.
+$$
+
+$$
+\Gamma(-1-\epsilon) = \frac{\Gamma(-1-\epsilon + 1)}{-1-\epsilon}\rightarrow +\infty,\ \hbox{as}\ \epsilon\rightarrow 0.
+$$
+
+$$
+\Gamma(-2+\epsilon) = \frac{\Gamma(-2+\epsilon + 1)}{-2+\epsilon}\rightarrow +\infty,\ \hbox{as}\ \epsilon\rightarrow 0.
+$$
+
+**page 70-73**
+
+(German mathematician) Ernst Kummer's method for calculating $\zeta(3)$.
+
+Let
+$$
+\alpha = \sum_{n=2}^{\infty} \frac{1}{(n-1)n(n+1)}.
+$$
+It's easy to show
+$$
+\alpha = \frac{1}{4}.
+$$
+Let $c$ be an arbitrary constant. We can write
+$$
+\begin{array}{rcl}
+\zeta(3)+c\alpha &=& 1 + \sum_{n=2}^{\infty}\frac{1}{n^3} + \sum_{n=2}^{\infty}\frac{c}{(n-1)n(n+1)}\\
+&=& 1 + \sum_{n=2}^{\infty} \frac{(n-1)(n+1)+cn^2}{n^3(n-1)(n+1)}.
+\end{array}
+$$
+Now let $c=-1$, and we have
+$$
+\zeta(3)-\frac{1}{4}=1+\sum_{n=2}^{\infty} \frac{-1}{n^3(n-1)(n+1)}.
+$$
+Thus, we have derived
+$$
+\zeta(3)=\frac{5}{4} - \sum_{n=2}^{\infty} \frac{1}{n^3(n-1)(n+1)},
+$$
+which converges as $n^{-5}$---much faster than the $n^{-3}$ convergence rate of $\sum_{k=1}^{\infty}\frac{1}{k^3}.$

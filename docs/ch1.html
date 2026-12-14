@@ -380,7 +380,7 @@ window.Quarto = {
 \sum_{k=1}^{\infty} \frac{1}{k^3}=?.
 \]</span> “The numerical value is easily calculated to be <span class="math inline">\(1.2020569\cdots\)</span> but, unlike the sum of the reciprocals squared, there is no known simple symbolic expression. The search for such an expression is, today, an ongoing efforts involving many of the best mathematicians in the world.”</p>
 <p><strong>page 11</strong></p>
-<p>“In 1859 the German mathematician Berhard Riemann extended Euler’s <span class="math inline">\(\zeta(s)\)</span> to complex values (which, of course, includes the integers as special cases). Today, <span class="math inline">\(\zeta(s)\)</span> is called the Riemann zeta function, although its origin is with Euler.”</p>
+<p>“In 1859 the German mathematician Bernhard Riemann extended Euler’s <span class="math inline">\(\zeta(s)\)</span> to complex values (which, of course, includes the integers as special cases). Today, <span class="math inline">\(\zeta(s)\)</span> is called the Riemann zeta function, although its origin is with Euler.”</p>
 <p>Euler’s definition: <span class="math display">\[
 \zeta(s)=\sum_{k=1}^{\infty}\frac{1}{k^s},
 \]</span> where integer <span class="math inline">\(s\ge 2.\)</span></p>
@@ -429,6 +429,70 @@ A = \sum_{k=1}^{\infty} \frac{1}{2k - 1},
 \]</span> and <span class="math display">\[
 B = -\sum_{k=1}^{\infty} \frac{1}{2k}.
 \]</span> “Just Riemann’s observation that there is always some rearrangement of terms in <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> that will result in the convergence of <span class="math inline">\(A+B\)</span> to any value, negative or positive, that you wish.”</p>
+<p><strong>page 25</strong></p>
+<p>Definition of Gamma function: <span class="math display">\[
+\Gamma(t) = \int_{0}^{\infty} x^{t-1} e^{-x}dx,\ t&gt;0.
+\]</span></p>
+<p>Recurrence relation: <span class="math display">\[
+\Gamma(t+1) = t\Gamma(t).
+\]</span> For positive integer <span class="math inline">\(n\)</span>, <span class="math display">\[
+\Gamma(n) = (n-1)!.
+\]</span></p>
+<p>Rewriting the recurrence relation as <span class="math display">\[
+\Gamma(t) = \frac{\Gamma(t+1)}{t},
+\]</span> we can extend <span class="math inline">\(\Gamma(t)\)</span> for <span class="math inline">\(t\in (-1, 0)\cup (-2, -1)\cup (-3, -2)\cup \cdots.\)</span></p>
+<p><strong>page 27</strong></p>
+<p>Define <span class="math display">\[
+t! = \Gamma(t+1),
+\]</span> for <span class="math inline">\(t&gt;-1\)</span> or <span class="math inline">\(t&lt;-1\)</span> but not a negative integer.</p>
+<p>Special cases: <span class="math display">\[
+(-\frac{1}{2})!=\Gamma(-\frac{1}{2}+1)=\Gamma(\frac{1}{2})=\sqrt{\pi},
+\]</span> and <span class="math display">\[
+(\frac{1}{2})! = \Gamma(\frac{1}{2}+1)=\frac{1}{2}\Gamma(\frac{1}{2})=\frac{\sqrt{\pi}}{2}.
+\]</span> Interesting fact: <span class="math display">\[
+(-\frac{1}{2})! (\frac{1}{2})! = \frac{\pi}{2}.
+\]</span></p>
+<p><strong>page 33</strong></p>
+<p><span class="math display">\[
+(n!)(-n)! = \frac{n\pi}{\sin(n\pi)}.
+\]</span></p>
+<p><strong>page 35</strong></p>
+<p><span class="math display">\[
+n\Gamma(n)\Gamma(1-n) = \frac{n\pi}{\sin(n\pi)},
+\]</span> or equivalently <span class="math display">\[
+n!(-n)! = \frac{n\pi}{\sin(n\pi)},
+\]</span> which implies <span class="math display">\[
+(-n)!=\frac{n\pi}{n!\sin(n\pi)}.
+\]</span></p>
+<p><strong>sidebar</strong></p>
+<p>Let <span class="math inline">\(\epsilon\)</span> be a tiny positive number (i.e.&nbsp;it can be as close to 0 from the right as possible). <span class="math display">\[
+\Gamma(-\epsilon) = \frac{\Gamma(-\epsilon + 1)}{-\epsilon}\rightarrow -\infty,\ \hbox{as}\ \epsilon\rightarrow 0.
+\]</span></p>
+<p><span class="math display">\[
+\Gamma(-1+\epsilon) = \frac{\Gamma(-1+\epsilon + 1)}{-1+\epsilon}\rightarrow -\infty,\ \hbox{as}\ \epsilon\rightarrow 0.
+\]</span></p>
+<p><span class="math display">\[
+\Gamma(-1-\epsilon) = \frac{\Gamma(-1-\epsilon + 1)}{-1-\epsilon}\rightarrow +\infty,\ \hbox{as}\ \epsilon\rightarrow 0.
+\]</span></p>
+<p><span class="math display">\[
+\Gamma(-2+\epsilon) = \frac{\Gamma(-2+\epsilon + 1)}{-2+\epsilon}\rightarrow +\infty,\ \hbox{as}\ \epsilon\rightarrow 0.
+\]</span></p>
+<p><strong>page 70-73</strong></p>
+<p>(German mathematician) Ernst Kummer’s method for calculating <span class="math inline">\(\zeta(3)\)</span>.</p>
+<p>Let <span class="math display">\[
+\alpha = \sum_{n=2}^{\infty} \frac{1}{(n-1)n(n+1)}.
+\]</span> It’s easy to show <span class="math display">\[
+\alpha = \frac{1}{4}.
+\]</span> Let <span class="math inline">\(c\)</span> be an arbitrary constant. We can write <span class="math display">\[
+\begin{array}{rcl}
+\zeta(3)+c\alpha &amp;=&amp; 1 + \sum_{n=2}^{\infty}\frac{1}{n^3} + \sum_{n=2}^{\infty}\frac{c}{(n-1)n(n+1)}\\
+&amp;=&amp; 1 + \sum_{n=2}^{\infty} \frac{(n-1)(n+1)+cn^2}{n^3(n-1)(n+1)}.
+\end{array}
+\]</span> Now let <span class="math inline">\(c=-1\)</span>, and we have <span class="math display">\[
+\zeta(3)-\frac{1}{4}=1+\sum_{n=2}^{\infty} \frac{-1}{n^3(n-1)(n+1)}.
+\]</span> Thus, we have derived <span class="math display">\[
+\zeta(3)=\frac{5}{4} - \sum_{n=2}^{\infty} \frac{1}{n^3(n-1)(n+1)},
+\]</span> which converges as <span class="math inline">\(n^{-5}\)</span>—much faster than the <span class="math inline">\(n^{-3}\)</span> convergence rate of <span class="math inline">\(\sum_{k=1}^{\infty}\frac{1}{k^3}.\)</span></p>
 
 
 
