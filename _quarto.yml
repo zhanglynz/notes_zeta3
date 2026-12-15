@@ -11,6 +11,7 @@ book:
     - index.qmd
     - book_preface.qmd 
     - ch1.qmd
+    - ch2.qmd 
 
 format:
   html:

@@ -1,0 +1,47 @@
+# More Wizard Math and the Zeta Function
+
+**page 85**
+
+Definition of the beta function 
+$$
+B(m, n) = \int_{0}^1 x^{m-1}(1-x)^{n-1}dx,\ m>0,\ n>0.
+$$
+**page 90**
+
+$$
+B(m, n) = \frac{\Gamma(m)\Gamma(n)}{\Gamma(m+n)}.
+$$
+
+**page 98**
+
+$$
+\int_0^1\int_0^1 \frac{dxdy}{1-xy}=\frac{\pi^2}{6}=\zeta(2).
+$$
+**page 134**
+
+$$
+\sum_{n=1}^{\infty} \frac{1}{n(n+1)\cdots (n+p)}=\frac{1}{p p!},
+$$
+where $p$ is any positive integer.
+
+**Proof** (given by Gemini): Define
+$$
+b_n = \frac{1}{n(n+1)\cdots (n+p-1)}.
+$$
+Define
+$$
+S_N=\sum_{n=1}^N \frac{1}{n(n+1)\cdots (n+p)}:=\sum_{n=1}^N a_n.
+$$
+Noticing that 
+$$
+b_n - b_{n+1}=pa_n,
+$$
+we have
+$$
+S_n= \sum_{n=1}^N \frac{b_n-b_{n+1}}{p}=\frac{b_1 - b_{N+1}}{p}.
+$$
+Therefore,
+$$
+\lim_{N\rightarrow \infty} S_N = \frac{b_1}{p}=\frac{1}{p p!}.
+$$
+

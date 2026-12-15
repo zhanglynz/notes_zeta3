@@ -28,5 +28,15 @@
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Euler's Problem</span>"
     ]
+  },
+  {
+    "objectID": "ch2.html",
+    "href": "ch2.html",
+    "title": "3  More Wizard Math and the Zeta Function",
+    "section": "",
+    "text": "page 85\nDefinition of the beta function \\[\nB(m, n) = \\int_{0}^1 x^{m-1}(1-x)^{n-1}dx,\\ m&gt;0,\\ n&gt;0.\n\\] page 90\n\\[\nB(m, n) = \\frac{\\Gamma(m)\\Gamma(n)}{\\Gamma(m+n)}.\n\\]\npage 98\n\\[\n\\int_0^1\\int_0^1 \\frac{dxdy}{1-xy}=\\frac{\\pi^2}{6}=\\zeta(2).\n\\] page 134\n\\[\n\\sum_{n=1}^{\\infty} \\frac{1}{n(n+1)\\cdots (n+p)}=\\frac{1}{p p!},\n\\] where \\(p\\) is any positive integer.\nProof (given by Gemini): Define \\[\nb_n = \\frac{1}{n(n+1)\\cdots (n+p-1)}.\n\\] Define \\[\nS_N=\\sum_{n=1}^N \\frac{1}{n(n+1)\\cdots (n+p)}:=\\sum_{n=1}^N a_n.\n\\] Noticing that \\[\nb_n - b_{n+1}=pa_n,\n\\] we have \\[\nS_n= \\sum_{n=1}^N \\frac{b_n-b_{n+1}}{p}=\\frac{b_1 - b_{N+1}}{p}.\n\\] Therefore, \\[\n\\lim_{N\\rightarrow \\infty} S_N = \\frac{b_1}{p}=\\frac{1}{p p!}.\n\\]",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>More Wizard Math and the Zeta Function</span>"
+    ]
   }
 ]
