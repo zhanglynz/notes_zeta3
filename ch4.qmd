@@ -1,0 +1,65 @@
+# Euler Sums, the Harmonic Series, and the Zeta Function
+
+**page 217-219**
+
+$$
+\sum_{q=1}^{\infty} \frac{h(q)}{q^2}=2\zeta(3)=2.404113\cdots,
+$$
+and
+$$
+\sum_{q=1}^{\infty} \frac{h(q)}{q^3}=\frac{5}{4}\zeta(4)=\frac{\pi^4}{72}=1.352904\cdots.
+$$
+
+**page 221**
+
+For integers $m$ and $q$, where $m\ge q\ge 1$, 
+$$
+\begin{array}{cl}
+ &\sum_{n=1}^M [f(n)-f(n+q)]\\
+=& \sum_{n=1}^q f(n) - \sum_{n=1}^q f(M+n).
+\end{array}
+$$
+Special case: If $q=1$, then the above equation becomes
+$$
+\sum_{n=1}^M[f(n) - f(n+1)] = f(q) - f(M+1).
+$$
+
+**page 228**
+
+$$
+\sum_{q=1}^{\infty} \frac{h(q)}{q(q+1)} = \zeta(2).
+$$
+
+**page 229**
+
+$$
+\sum_{q=1}^{\infty} \frac{h(q)}{(q+1)^2}=\zeta(3).
+$$
+
+**page 231**
+
+$$
+\sum_{q=1}^{\infty} \frac{h(q)}{(q+2)^2}=\zeta(3)+\zeta(2)-2.
+$$
+
+**page 240**
+
+$$
+\sum_{q=1}^{\infty} \frac{h^2(q)}{q(q+1)}=3\zeta(3).
+$$
+
+**page 241**
+
+$$
+\sum_{q=1}^{\infty} \frac{h^2(q)}{q^2}=\frac{17}{4}\zeta(4).
+$$
+
+**page 256**
+
+$$
+\sum_{q=1}^{\infty} (-1)^{q+1}\frac{h(q)}{q^2}=\frac{5}{8}\zeta(3).
+$$
+
+**page 258**
+
+A book: ***(Almost) Impossible Integrals, Sums, and Series***, by Cornel Ioan Valean, Springer 2019.
