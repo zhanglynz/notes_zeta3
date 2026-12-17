@@ -48,5 +48,15 @@
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Euler Sums, the Harmonic Series, and the Zeta Function</span>"
     ]
+  },
+  {
+    "objectID": "ch_prob.html",
+    "href": "ch_prob.html",
+    "title": "5  Challenge Problem Solution",
+    "section": "",
+    "text": "page 309\nBoth \\(f(t)= \\cos (t)\\) and \\(g(t)= \\cos (\\sqrt{2}t)\\) are periodic functions, but \\[\nu(t) = f(t)+g(t)\n\\] is not a periodic function. Why? Suppose \\(T&gt;0\\) is a period of \\(u(t)\\). Then \\[\n\\cos(t+T) + \\cos(\\sqrt{2}(t+T))=\\cos(t)+\\cos(\\sqrt{2}t).\n\\] Plugging \\(t=0\\) into the above, we have \\[\n\\cos(T)+\\cos(\\sqrt{2}T)=2,\n\\] which means \\[\ncos(T)=\\cos(\\sqrt{2}T)=1\n\\] or \\[T = 2m\\pi\\] and \\[\\sqrt{2}T=2n\\pi\\] for some positive integer \\(m\\) and \\(n\\). At this point, we can derive \\[\n\\sqrt{2}=\\frac{n}{m},\n\\] which contradicts the fact \\(\\sqrt{2}\\) being an irrational number. Therefore, our assumption that there exists \\(T&gt;0\\) as a period of \\(u(t)\\) must be wrong.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Challenge Problem Solution</span>"
+    ]
   }
 ]

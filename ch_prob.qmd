@@ -1,0 +1,31 @@
+# Challenge Problem Solution
+
+**page 309**
+
+Both $f(t)= \cos (t)$ and $g(t)= \cos (\sqrt{2}t)$ are periodic functions,
+but 
+$$
+u(t) = f(t)+g(t)
+$$
+is not a periodic function. Why? Suppose $T>0$ is a period of $u(t)$. Then
+$$
+\cos(t+T) + \cos(\sqrt{2}(t+T))=\cos(t)+\cos(\sqrt{2}t).
+$$
+Plugging $t=0$ into the above, we have
+$$
+\cos(T)+\cos(\sqrt{2}T)=2,
+$$
+which means
+$$
+cos(T)=\cos(\sqrt{2}T)=1
+$$
+or
+$$T = 2m\pi$$
+and
+$$\sqrt{2}T=2n\pi$$
+for some positive integer $m$ and $n$. At this point, we can derive
+$$
+\sqrt{2}=\frac{n}{m},
+$$
+which contradicts the fact $\sqrt{2}$ being an irrational number. Therefore, our
+assumption that there exists $T>0$ as a period of $u(t)$ must be wrong.
